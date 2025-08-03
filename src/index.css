@@ -1,0 +1,10 @@
+.app-container {
+  background-color: #101113;
+  min-height: 100vh;
+  padding: 4rem 0;
+  color: #C1C2C5;
+}
+
+.search-button:hover {
+  transform: scale(1.05);
+}
